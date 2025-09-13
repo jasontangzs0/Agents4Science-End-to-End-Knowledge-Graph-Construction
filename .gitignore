@@ -1,0 +1,6 @@
+__pycache__/
+__MACOSX/
+BC5CDR/
+CDR_Data/
+venv/
+*.json
